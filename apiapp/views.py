@@ -12,3 +12,6 @@ def countries(request):
     countries = response.json()
     print(countries)
     return render(request, 'countries.html', {'countries': countries})
+
+def currency(request):
+    pass
